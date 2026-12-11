@@ -1,0 +1,7 @@
+{
+  "name": "msa-elearning-local",
+  "owner": { "name": "MSA-Plugin contributors" },
+  "plugins": [
+    { "name": "msa-elearning", "source": "./", "description": "MSA University e-learning helper" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "msa-elearning",
+  "version": "0.1.0",
+  "description": "MSA University e-learning (Moodle) for Claude: deadlines, courses, approved assignment and forum submissions, reminders. Your login stays in your OS keychain.",
+  "author": { "name": "MSA-Plugin contributors" },
+  "keywords": ["msa", "moodle", "university", "deadlines"],
+  "mcpServers": {
+    "msa-elearning": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/msa-elearning.js", "mcp"]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_comment": "Default CSS selectors for MSA's Moodle (4.5, theme almondb). Override any of them in %LOCALAPPDATA%\\msa-elearning\\selectors.json without touching the code. Comma lists are tried as one CSS selector.",
+  "login": {
+    "pagePathContains": "/login/",
+    "username": "#username, input[name=username]",
+    "password": "#password, input[name=password]",
+    "submit": "#loginbtn, button[type=submit]",
+    "error": "#loginerrormessage, .loginerrors .alert, .alert-danger",
+    "changePasswordPathContains": "/login/change_password.php",
+    "guestPattern": "guest access|\\(guest\\)|زائر"
+  },
+  "verification": {
+    "pagePathContains": "/admin/tool/mfa/",
+    "factorEmailLink": "a[href*='factor=email'], button[value='email'], input[value='email']",
+    "codeInput": "#id_verificationcode, input[name=verificationcode], input[autocomplete=one-time-code], input[name*=code i]",
+    "submit": "#id_submitbutton, button[type=submit], input[type=submit]",
+    "error": ".alert-danger, .invalid-feedback:not(:empty), .error"
+  },
+  "loggedIn": {
+    "marker": ".usermenu .userbutton, #user-menu-toggle, .usermenu .avatars, [data-region=user-menu]"
+  },
+  "course": {
+    "activity": "li.activity",
+    "activityLink": ".activityname a, a.aalink",
+    "activityName": ".instancename, .activityname",
+    "sectionTitle": ".sectionname, h3.sectionname"
+  },
+  "assign": {
+    "intro": ".activity-description, #intro, .box.generalbox.boxaligncenter",
+    "dates": "[data-region=activity-dates], .activity-dates",
+    "statusTable": ".submissionstatustable table, table.generaltable",
+    "editButton": "form[action*='editsubmission'] button, a[href*='action=editsubmission'], form[action*='view.php'] input[name=action][value=editsubmission] ~ button",
+    "filemanager": ".filemanager",
+    "filemanagerAdd": ".filemanager .fp-btn-add a, .filemanager .fp-btn-add button",
+    "filemanagerFilenames": ".filemanager .fp-filename, .filemanager .fp-file .fp-filename-field",
+    "pickerUploadRepo": ".file-picker .fp-repo-name:text-matches('upload', 'i'), .fp-repo a:has-text('Upload a file')",
+    "pickerFileInput": "input[type=file][name=repo_upload_file], .file-picker input[type=file]",
+    "pickerUploadButton": ".fp-upload-btn, button:has-text('Upload this file')",
+    "restrictions": ".fp-restrictions, .form-filetypes-descriptions",
+    "onlineTextArea": "#id_onlinetext_editor, textarea[name='onlinetext_editor[text]']",
+    "saveButton": "#id_submitbutton",
+    "submitForGradingButton": "form[action*='view.php'] input[name=action][value=submit] ~ button, form:has(input[name=action][value=submit]) button[type=submit], button:has-text('Submit assignment')",
+    "submissionStatement": "#id_submissionstatement, input[name=submissionstatement]",
+    "confirmSubmitButton": "#id_submitbutton"
+  },
+  "forum": {
+    "addDiscussionLink": "a[href*='post.php?forum='], a:has-text('Add discussion topic'), a:has-text('Add a new discussion topic')",
+    "subject": "#id_subject",
+    "message": "#id_message, textarea[name='message[text]']",
+    "advancedButton": "button[name=advancedadddiscussion], a:has-text('Advanced')",
+    "submit": "#id_submitbutton"
+  },
+  "finalActionText": "submit|post to forum|post|send|save changes|finish attempt|submit all|turn in|confirm|حفظ|إرسال|تسليم"
+}
